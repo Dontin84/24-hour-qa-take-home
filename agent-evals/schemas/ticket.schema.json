@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ExtractedSupportTicket",
+  "type": "object",
+  "required": ["ticketId", "customerEmail", "severity", "category", "affectedVersion", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "ticketId": { "type": ["string", "null"] },
+    "customerEmail": { "type": ["string", "null"] },
+    "severity": {
+      "type": ["string", "null"],
+      "enum": ["low", "medium", "high", "critical", null]
+    },
+    "category": {
+      "type": ["string", "null"],
+      "enum": ["auth", "billing", "performance", "ui", "other", null]
+    },
+    "affectedVersion": { "type": ["string", "null"] },
+    "summary": { "type": "string", "minLength": 1 }
+  }
+}

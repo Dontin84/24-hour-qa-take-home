@@ -1,0 +1,22 @@
+{
+  "name": "24-hour-qa-take-home",
+  "version": "1.0.0",
+  "description": "End-to-end 24-Hour QA Take-Home covering Web E2E, Public APIs, Accessibility, Perf Plan, and Gemini vs ChatGPT Agent Evaluation",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:web": "playwright test --project=web-chromium",
+    "test:api": "playwright test --project=api",
+    "test:headed": "playwright test --project=web-chromium --headed",
+    "test:ui": "playwright test --ui",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.0",
+    "ajv": "^8.17.1",
+    "typescript": "^5.8.2"
+  }
+}
